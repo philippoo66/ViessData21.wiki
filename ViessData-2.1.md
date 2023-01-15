@@ -30,7 +30,7 @@ Die ganze Hard-Programmierung der Adressen und Wertekonvertierung etc habe ich a
 
 ## Und was noch?
 
-Es gibt ziemlich vollständige Datenpunktlisten. Die werde ich auch noch hochladen. Und vielleicht noch ein Tool schreiben um auch xml's für Viessdata zu generieren. Aber man kann ja die DP Adressen und Längen auf 'online' in die Liste schreiben wenn man was Spezielles machen möchte, oder auch die vito_DP.xml händisch ergänzen...
+Es gibt ziemlich vollständige Datenpunktlisten. Die werde ich auch noch hochladen. Und vielleicht noch ein Tool schreiben um auch xml's für Viessdata zu generieren. Aber man kann ja die DP Adressen und Längen auch 'online' in die Liste schreiben wenn man was Spezielles machen möchte, oder auch die vito_DP.xml händisch ergänzen...
 
 soweit - viel Spass!
 
