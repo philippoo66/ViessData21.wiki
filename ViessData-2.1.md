@@ -4,7 +4,7 @@ Zunächst möchte ich mich ganz herzlich bei allen bedanken, die die hervorragen
 
 Obwohl inzwischen seit ein paar Jahren die Geräte mit Optolink Schnittstelle durch die E3 Gerätegeneration ersetzt wurden, gibt es noch so einige, die ViessData benutzen. So wie ich auch, weil ich meine Heizung auf keinen Fall in's Internet stelle und dann irgendwer auch noch ohne mein Wissen dran rumstellt und meine ganzen ja auch nicht ganz unpersönlichen Daten 24/7 mitschreibt.
 
-Also habe ViessData noch mal etwas überarbeitet. Von aussen sieht man nicht viel, aber im Inneren hat sich schon ein wenig getan. Das Wichtigste ist wahrscheinlich die Umstellung auf die gekapselte asynchrone Kommunikationsbibliothek OptoLinkCommAsyncLib.dll und damit die Entflechtung von Applikation und Kommunikation, wordurch ein erheblich saubereres Betriebsverhalten möglich wurde.  
+Also habe ich ViessData noch mal etwas überarbeitet. Von aussen sieht man nicht viel, aber im Inneren hat sich schon ein wenig getan. Das Wichtigste ist wahrscheinlich die Umstellung auf die gekapselte asynchrone Kommunikationsbibliothek OptoLinkCommAsyncLib.dll und damit die Entflechtung von Applikation und Kommunikation, wordurch ein erheblich saubereres Betriebsverhalten möglich wurde.  
 
 Die OptoLinkCommAsyncLib.dll könnt ihr übrigens auch in eure Tools einbauen, dazu wird es demnächst noch ein eigenes Projekt geben. Das sind jedenfalls so schöne Funktionen wie ReadDataA(addr, len), WriteDataA(addr, data[]) oder Read2ByteValueA(addr), Write1ByteValuA(addr, val) usw. drin. 
 
