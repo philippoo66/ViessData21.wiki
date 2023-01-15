@@ -27,6 +27,7 @@ Die ganze Hard-Programmierung der Adressen und Wertekonvertierung etc habe ich a
 * sauberes, stabiles Beenden/Schliessen des Programms
 * noch so Kleinigkeiten wie Behandlung der Dezimaltrennzeichenproblematik, Betriebssystem-(un)abhängige Bildung der Datei-Pfade, Anpassung einiger Wertebereiche, Textboxwerte mit TryParse() statt mit Parse() und Absturz...
 * Durch die 'Entflechtung' der Kommunikation von der Oberflächenbehandlung sind Anpassungen und 'Tweaks' jetzt viel einfacher.
+* Ach ja, last not least ViessData 2.1 ist portiert auf das .NET Framework 4.5 (wegen dem async...)
 
 ## Und was noch?
 
@@ -35,4 +36,5 @@ Es gibt ziemlich vollständige Datenpunktlisten. Die werde ich auch noch hochlad
 soweit - viel Spass!
 
 Phil
+ 
 
