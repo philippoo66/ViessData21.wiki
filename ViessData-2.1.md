@@ -40,7 +40,7 @@ Phil
 
 ## Die Version 2.2 ist da!
 
-Das Wichtigste ist, dass die hart-programmierte Wertekonvertierung (ausser bei Zeit/Datum und den Heiz/etc/zeiten) raus ist. Es zählt jetzt durchgehend der als <precision> angegebene Umrechnungsfaktor aus der vito_DP.xml. Wenn diesem ein Minus-Zeichen vorangestellt ist (er also eigentlich negativ ist), werden die hex-Werte signed interpretiert. Dadurch ist die xml besser zu utilisieren.
+Das Wichtigste ist, dass die hart-programmierte Wertekonvertierung (ausser bei Zeit/Datum und den Heiz/etc/zeiten) raus ist. Es zählt jetzt durchgehend der als 'precision' angegebene Umrechnungsfaktor aus der vito_DP.xml. Wenn diesem ein Minus-Zeichen vorangestellt ist (er also eigentlich negativ ist), werden die hex-Werte signed interpretiert. Dadurch ist die xml besser zu utilisieren.
 
 Ausserdem ist das NotifyIcon raus. Das Fehlen des Icon Files in der AppOnly zip hatte bedingt, dass die 2.1.0.7 als AppOnly nicht lief. Das ist aber nicht der Grund für das Rauswerfen, und das Icon File ist jetzt auch im AppOnly Package drin.
 
