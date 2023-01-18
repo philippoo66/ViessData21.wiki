@@ -1,4 +1,4 @@
-# Welcome to the ViessData21 Wiki!
+# 🔥 Welcome to the ViessData21 Wiki!
 
 Zunächst möchte ich mich ganz herzlich bei allen bedanken, die die hervorragende Arbeit geleistet haben, auf der ich aufsetzen konnte - Chris für das ViessData 2.0, allen, die die Kommunikation und die unterschiedlichen Protokolle 'rausgesnifft' haben, und auch denen, die die Datenpunkte in Erfahrung gebracht haben!
 
@@ -13,7 +13,7 @@ Einfach Port öffnen, ggf. noch 300er Protokoll aktivieren und loslesen/schreibe
 Die ganze Hard-Programmierung der Adressen und Wertekonvertierung etc habe ich erstmal so gelassen, VD 2.1 ist auch was die csv und xml Dateien anbetrifft kompatibel zur 2.06. Der alte Code ist auskommentiert aber noch da.
  
 
-## Was ist jetzt neu an Version 2.1
+## Was ist jetzt neu an Version 2.1?
 
 * Werte schreiben funktioniert jetzt explizit per Enter Taste, es gibt eine Rückmeldung bezüglich der erfolgreichen Durchführung.
 * Das ganze 'lese_alles_zweimal' ist Vergangenheit. Es wird alles gelesen a) am Anfang und b) wenn man den entsprechenden Knopf oben links drückt, dann aber auch definitiv und unmittelbar (ist aber gegen das zyklische Lesen verriegelt und andersrum, dazu muss VD natürlich verbunden sein).
@@ -38,3 +38,10 @@ soweit - viel Spass!
 Phil
  
 
+## Die Version 2.2 ist da!
+
+Das Wichtigste ist, dass die hart-programmierte Wertekonvertierung (ausser bei Zeit/Datum und den Heiz/etc/zeiten) raus ist. Es zählt jetzt durchgehend der als <precision> angegebene Umrechnungsfaktor aus der vito_DP.xml. Wenn diesem ein Minus-Zeichen vorangestellt ist (er also eigentlich negativ ist), werden die hex-Werte signed interpretiert. Dadurch ist die xml besser zu utilisieren.
+
+Ausserdem ist das NotifyIcon raus. Das Fehlen des Icon Files in der AppOnly zip hatte bedingt, dass die 2.1.0.7 als AppOnly nicht lief. Das ist aber nicht der Grund für das Rauswerfen, und das Icon File ist jetzt auch im AppOnly Package drin.
+
+![grafik](https://user-images.githubusercontent.com/122479122/213072323-d01757d3-f261-44f7-8431-a2bac2adaa83.png)
