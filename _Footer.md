@@ -1,0 +1,1 @@
+[Kontakt zum Autor / Contact the author](https://github.com/philippoo66/ViessData21/discussions/1)
