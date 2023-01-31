@@ -45,3 +45,17 @@ Das Wichtigste ist, dass die hart-programmierte Wertekonvertierung (ausser bei Z
 Ausserdem ist das NotifyIcon raus. Das Fehlen des Icon Files in der AppOnly zip hatte bedingt, dass die 2.1.0.7 als AppOnly nicht lief. Das ist aber nicht der Grund für das Rauswerfen, und das Icon File ist jetzt auch im AppOnly Package drin.
 
 ![grafik](https://user-images.githubusercontent.com/122479122/213072323-d01757d3-f261-44f7-8431-a2bac2adaa83.png)
+
+## Version 2.3 coming up soon!
+
+ne Menge Kleinkram gemacht, viel um 'Bedienungsunzulänglichkeiten' abzufangen und die Sache sicherer zu machen.
+
+In dem Sinne auch die Heiz/etc/zeiten Geschichte überarbeitet und ein paar nützliche Funktionen hinzugefügt
+
+![grafik](https://user-images.githubusercontent.com/122479122/215903770-cc94e4a4-fe7f-45cd-b593-1736fd43a575.png)
+
+und man kann jetzt auch String Parameter 'sinnvoll' auslesen und die Liste ist jetzt 'full width' (die COM Port Einstellung ist auf den letzten Tab gewandert)
+
+![grafik](https://user-images.githubusercontent.com/122479122/215903376-d224abd1-e0bc-49b8-8dc0-fbfc4fdcf461.png)
+
+
