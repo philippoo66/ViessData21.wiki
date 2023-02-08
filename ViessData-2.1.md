@@ -45,7 +45,7 @@ Ausserdem ist das NotifyIcon raus. Das Fehlen des Icon Files in der AppOnly zip 
 
 ![grafik](https://user-images.githubusercontent.com/122479122/213072323-d01757d3-f261-44f7-8431-a2bac2adaa83.png)
 
-## Version 2.3 coming up soon!
+## Version 2.3 jetzt da!
 
 ne Menge Kleinkram gemacht, viel um 'Bedienungsunzulänglichkeiten' abzufangen und die Sache sicherer zu machen.
 
