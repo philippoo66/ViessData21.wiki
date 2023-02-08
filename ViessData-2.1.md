@@ -6,12 +6,11 @@ Obwohl inzwischen seit ein paar Jahren die Geräte mit Optolink Schnittstelle du
 
 Also habe ich ViessData noch mal etwas überarbeitet. Von aussen sieht man nicht viel, aber im Inneren hat sich schon ein wenig getan. Das Wichtigste ist wahrscheinlich die Umstellung auf die gekapselte asynchrone Kommunikationsbibliothek OptoLinkCommAsyncLib.dll und damit die Entflechtung von Applikation und Kommunikation, wordurch ein erheblich saubereres Betriebsverhalten möglich wurde.  
 
+Die ganze Hard-Programmierung der Adressen und Wertekonvertierung etc habe ich erstmal so gelassen, VD 2.1 ist auch was die csv und xml Dateien anbetrifft kompatibel zur 2.06. Der alte Code ist auskommentiert aber noch da.
+ 
 Die **OptoLinkCommAsyncLib.dll** könnt ihr übrigens auch in eure Tools einbauen, dazu wird es demnächst noch ein eigenes Projekt geben. Da sind jedenfalls so schöne Funktionen wie ReadDataA(addr, len), WriteDataA(addr, data[]) oder Read2ByteValueA(addr), Write1ByteValueA(addr, val) usw. drin. 
 
 Einfach Port öffnen, ggf. noch 300er Protokoll aktivieren und loslesen/schreiben. Keine Gedanken um irgendwelchen flow control, timing, COM port, Bits und Bytes und so. Die Kommunikation ist gequeuet, d.h. man kann sie lustig befeuern mit Kommunikationsrequests und alles wird der Reihe nach abgearbeitet, inklusive Delay um die Steuerung nicht zu überfordern.
-
-Die ganze Hard-Programmierung der Adressen und Wertekonvertierung etc habe ich erstmal so gelassen, VD 2.1 ist auch was die csv und xml Dateien anbetrifft kompatibel zur 2.06. Der alte Code ist auskommentiert aber noch da.
- 
 
 ## Was ist jetzt neu an Version 2.1?
 
