@@ -10,7 +10,7 @@ Die ganze Hard-Programmierung der Adressen und Wertekonvertierung etc habe ich e
  
 Die **OptoLinkCommAsyncLib.dll** könnt ihr übrigens auch in eure Tools einbauen, dazu wird es demnächst noch ein eigenes Projekt geben. Da sind jedenfalls so schöne Funktionen wie ReadDataA(addr, len), WriteDataA(addr, data[]) oder Read2ByteValueA(addr), Write1ByteValueA(addr, val) usw. drin. 
 
-Einfach Port öffnen, ggf. noch 300er Protokoll aktivieren und loslesen/schreiben. Keine Gedanken um irgendwelchen flow control, timing, COM port, Bits und Bytes und so. Die Kommunikation ist gequeuet, d.h. man kann sie lustig befeuern mit Kommunikationsrequests und alles wird der Reihe nach abgearbeitet, inklusive Delay um die Steuerung nicht zu überfordern.
+Einfach Port öffnen, ggf. noch 300er Protokoll aktivieren und loslesen/schreiben. Keine Gedanken um irgendwelchen flow control, timing, COM port, Bits und Bytes und so. Die Kommunikation ist gequeuet, d.h. man kann sie lustig befeuern mit Kommunikationsrequests und alles wird der Reihe nach abgearbeitet, inklusive einstellbarem Hold-off um die Steuerung nicht zu überfordern.
 
 ## Was ist jetzt neu an Version 2.1?
 
